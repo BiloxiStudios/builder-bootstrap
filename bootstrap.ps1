@@ -39,7 +39,7 @@ try {
     if ($SkipCuda) { $provArgs.SkipCuda = $true }
     if ($SshPubKey) { $provArgs.SshPubKey = $SshPubKey }
     if ($SimpleHelpMsi) { $provArgs.SimpleHelpMsi = $SimpleHelpMsi }
-    # Low-RAM physical boxes (DOMOVOI ~8GB): prefer C:\cargo over Dev Drive create failures
+    # Low-RAM physical boxes (~8GB): prefer C:\cargo over Dev Drive create failures
     & "$work\provision-windows-builder.ps1" @provArgs
   }
   # NOTE: must be $(...) (subexpression), not bare (...) — after the & call operator,
