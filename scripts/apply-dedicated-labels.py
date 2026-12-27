@@ -18,7 +18,6 @@ PLAN: dict[int, list[str]] = {
     36: ["build-desktop-windows", "mm", "build-mm-win"],  # bx-w11-build02 — rust-msvc kept
     37: ["build-desktop-windows", "mm", "build-mm-win"],  # bl-w11-build01 — rust-msvc kept
     42: ["build-desktop-windows", "rust-msvc"],  # CC-W11-BUILD01
-    41: ["build-test-windows"],  # DOMOVOI
     39: ["build-e2e"],  # WIN-G10JLRFN20E
     43: ["build-desktop-linux"],  # proxmox-linux-7
     44: ["build-desktop-linux"],  # proxmox-linux-8

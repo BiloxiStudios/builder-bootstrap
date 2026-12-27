@@ -4,7 +4,7 @@ Self-deployable toolchain + GitHub Actions runner setup for **StudioBrain / Bilo
 
 One script per OS. Idempotent. Safe to re-run. Designed for:
 
-- Fresh boxes (HYDRA Hyper-V, Proxmox LXC/VM, physical Dell like DOMOVOI, Cloudcroft Hyper-V, macOS build VMs)
+- Fresh boxes (HYDRA Hyper-V, Proxmox LXC/VM, physical Dell PCs, Cloudcroft Hyper-V, macOS build VMs)
 - SimpleHelp / grae.support “run script” one-liners
 - Agent re-provision (`bx-infra` / `windows-build-deploy` skill)
 
@@ -86,7 +86,7 @@ common/TOOLCHAIN.md              # version pins / rationale
 
 ## Ownership
 
-- Infra seat: `bx-infra` (Biloxi runners, DOMOVOI, HYDRA)
+- Infra seat: `bx-infra` (Biloxi runners, HYDRA)
 - Desktop builds: `sb-desktop`
 - Do **not** commit PATs or MAK keys. Pass at runtime from Vaultwarden.
 
